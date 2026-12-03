@@ -134,20 +134,17 @@ A curated list of the best open-source anomaly detection & alerting software, AI
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AIOps, anomaly detection, and observability software market is estimated at **$8.5 billion to $15 billion** (growing at ~24%–32% CAGR). The sector is **moderately fragmented with strong consolidation tendencies**: while hundreds of specialized startups and open-source tools compete in niche pillars (such as data observability or log parsing), a handful of large platform vendors (including Datadog, Dynatrace, and Cisco/Splunk) command a substantial share of enterprise spend and actively acquire point solutions.
 
-* [Dynatrace Performance Anomalies Detection (Davis AI)](https://dynatrace.com) - Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to automatically detect performance anomalies without static thresholds.
-
-* [Anodot](https://anodot.com) - Autonomous AI-driven business and operational monitoring platform specializing in real-time multivariate time-series anomaly detection and instant alerting.
-
-* [Datadog Watchdog](https://datadoghq.com) - Always-on algorithmic observability engine inside Datadog that automatically detects performance anomalies, correlates faulty deployments, and triggers smart alerts.
-
-* [BigPanda](https://bigpanda.io) - AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights.
-
-* [Moogsoft (Dell Technologies)](https://moogsoft.com) - Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early anomaly detection.
-
-* [New Relic AI](https://newrelic.com) - Full-stack observability platform offering proactive anomaly detection, alert correlation, and generative AI incident diagnostics.
-
-* [Splunk IT Service Intelligence (ITSI)](https://splunk.com) - AIOps and service monitoring solution leveraging machine learning for adaptive thresholding, predictive health scores, and automated event alerting.
-
-* [Monte Carlo](https://montecarlodata.com) - End-to-end Data Observability platform using machine learning to automatically detect data downtime, freshness, volume, and schema anomalies across warehouses.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Moogsoft (Dell Technologies)](https://moogsoft.com) | Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early anomaly detection. | Enterprise quote-based (bundled via Dell ISG/AIOps portfolios; no public list price) | No self-serve free tier; custom enterprise PoC / demo coordinated via Dell sales | ~$200B–$230B+ market cap (parent Dell Technologies; $113.5B FY26 revenue; Moogsoft raised $94.6M pre-acquisition) |
+| [Datadog Watchdog](https://datadoghq.com) | Always-on algorithmic observability engine inside Datadog that automatically detects performance anomalies, correlates faulty deployments, and triggers smart alerts. | Starts at **$15/host/month** (Infrastructure Pro, billed annually; $18/month on-demand) | **Free forever:** up to 5 hosts, 1-day metric retention (excludes APM & Watchdog) | ~$56B–$60B market cap (~$4.28B TTM revenue) |
+| [Splunk IT Service Intelligence (ITSI)](https://splunk.com) | AIOps and service monitoring solution leveraging machine learning for adaptive thresholding, predictive health scores, and automated event alerting. | Premium add-on on top of Splunk Enterprise/Cloud (ingest-based per GB/day or workload-based SVCs/vCPUs) | No public self-serve free tier; temporary developer/trial license (up to 6 months, ingest-capped) via sales | $28B acquisition valuation (acquired by Cisco) |
+| [Dynatrace Performance Anomalies Detection (Davis AI)](https://dynatrace.com) | Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to automatically detect performance anomalies without static thresholds. | Starts at **$7/month per host** (Foundation & Discovery) / **$29/month per host** (Infrastructure) / **$58/month** per 8 GiB host (Full-Stack) | **15-day free trial:** capped at 200,000 Davis Data Units (DDUs) & ~381 metrics at 1-min intervals; no permanent free tier | ~$12.5B–$13.6B market cap (~$2.02B annual revenue) |
+| [New Relic AI](https://newrelic.com) | Full-stack observability platform offering proactive anomaly detection, alert correlation, and generative AI incident diagnostics. | Standard tier: **$10/month** for 1st full user ($99/month additional); overages **$0.40/GB** | **Free forever:** 100 GB/month data ingest (hard stop), 1 full platform user, unlimited basic users, 8-day retention, 500 synthetic checks/month | ~$6.5B acquisition valuation (taken private in 2023; ~$900M+ ARR) |
+| [Monte Carlo](https://montecarlodata.com) | End-to-end Data Observability platform using machine learning to automatically detect data downtime, freshness, volume, and schema anomalies across warehouses. | Starts at **~$30,000–$50,000/year** (entry-level credit tier, ~1,000 monitors) | No self-serve free tier; **2-to-4 week PoC** scoped to a limited subset of data sources/tables | ~$1.6B valuation (Series D) |
+| [BigPanda](https://bigpanda.io) | AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights. | Starts at **20,000 universal credits** minimum on 1–3 year enterprise contracts | No self-serve free tier; guided **Proof of Value (PoV)** on a subset of live incident streams | ~$1.2B valuation (~$67M–$80M est. ARR) |
+| [Anodot](https://anodot.com) | Autonomous AI-driven business and operational monitoring platform specializing in real-time multivariate time-series anomaly detection and instant alerting. | Starts at **~$2,000/month** (~$24,000+/year) for baseline business/metric monitoring | No self-serve free tier; **30-to-60 day scoped PoC / pilot** connected to primary data sources | ~$65M–$69M total funding (~$1.5M–$14M est. ARR; valuation undisclosed) |
